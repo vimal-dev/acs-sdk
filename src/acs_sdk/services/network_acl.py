@@ -178,7 +178,7 @@ class NetworkACL(BaseService):
         return self._execute(
             "updateNetworkACLItem",
             payload,
-            envelope="updatenetworkaclitemresponse",
+            envelope="createnetworkaclresponse",
         )
 
     async def update_acl_item_async(
@@ -188,7 +188,7 @@ class NetworkACL(BaseService):
         return await self._execute_async(
             "updateNetworkACLItem",
             payload,
-            envelope="updatenetworkaclitemresponse",
+            envelope="createnetworkaclresponse",
         )
 
     def update_acl_list(self, payload: UpdateNetworkACLListRequest) -> APIResponse[Dict]:
