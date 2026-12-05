@@ -655,7 +655,7 @@ class VirtualMachine(BaseService):
         return self._execute(
             "resetSSHKeyForVirtualMachine",
             payload,
-            envelope="resetsshkeyforvirtualmachineresponse",
+            envelope="resetSSHKeyforvirtualmachineresponse",
         )
 
     async def reset_sshkey_for_vm_async(
@@ -665,7 +665,7 @@ class VirtualMachine(BaseService):
         return await self._execute_async(
             "resetSSHKeyForVirtualMachine",
             payload,
-            envelope="resetsshkeyforvirtualmachineresponse",
+            envelope="resetSSHKeyforvirtualmachineresponse",
         )
 
     def reset_userdata_for_vm(
