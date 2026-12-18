@@ -29,6 +29,7 @@ from acs_sdk.services.network import Network
 from acs_sdk.services.network_acl import NetworkACL
 from acs_sdk.services.network_offering import NetworkOffering
 from acs_sdk.services.region import Region
+from acs_sdk.services.resource_limit import ResourceLimit
 from acs_sdk.services.security_group import SecurityGroup
 from acs_sdk.services.service_offering import ServiceOffering
 from acs_sdk.services.snapshot import Snapshot
@@ -86,6 +87,7 @@ class ApacheCloudStack:
     networkacl: "NetworkACL"
     networkoffering: "NetworkOffering"
     region: "Region"
+    resourcelimit: "ResourceLimit"
     securitygroup: "SecurityGroup"
     serviceoffering: "ServiceOffering"
     snapshot: "Snapshot"
@@ -118,6 +120,7 @@ class ApacheCloudStack:
         "networkacl": NetworkACL,
         "networkoffering": NetworkOffering,
         "region": Region,
+        "resourcelimit": ResourceLimit,
         "securitygroup": SecurityGroup,
         "serviceoffering": ServiceOffering,
         "snapshot": Snapshot,
