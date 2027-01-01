@@ -20,6 +20,7 @@ from acs_sdk.services.capacity import Capacity
 from acs_sdk.services.console_session import ConsoleSession
 from acs_sdk.services.disk_offering import DiskOffering
 from acs_sdk.services.firewall import Firewall
+from acs_sdk.services.gpu import Gpu
 from acs_sdk.services.host import Host
 from acs_sdk.services.instance_group import InstanceGroup
 from acs_sdk.services.iso import ISO
@@ -81,6 +82,7 @@ class ApacheCloudStack:
     consolesession: "ConsoleSession"
     diskoffering: "DiskOffering"
     firewall: "Firewall"
+    gpu: "Gpu"
     host: "Host"
     job: "Job"
     kubernetes: "Kubernetes"
@@ -117,6 +119,7 @@ class ApacheCloudStack:
         "consolesession": ConsoleSession,
         "diskoffering": DiskOffering,
         "firewall": Firewall,
+        "gpu": Gpu,
         "host": Host,
         "job": Job,
         "kubernetes": Kubernetes,
