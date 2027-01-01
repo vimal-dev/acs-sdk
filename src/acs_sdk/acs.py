@@ -16,9 +16,11 @@ from acs_sdk.services.affinity_group import AffinityGroup
 from acs_sdk.services.autoscale import AutoScale
 from acs_sdk.services.base import BaseService
 from acs_sdk.services.backup_and_recovery import BackupAndRecovery
+from acs_sdk.services.capacity import Capacity
 from acs_sdk.services.console_session import ConsoleSession
 from acs_sdk.services.disk_offering import DiskOffering
 from acs_sdk.services.firewall import Firewall
+from acs_sdk.services.host import Host
 from acs_sdk.services.instance_group import InstanceGroup
 from acs_sdk.services.iso import ISO
 from acs_sdk.services.job import Job
@@ -75,9 +77,11 @@ class ApacheCloudStack:
     instancegroup: "InstanceGroup"
     iso: "ISO"
     backupandrecovery: "BackupAndRecovery"
+    capacity: "Capacity"
     consolesession: "ConsoleSession"
     diskoffering: "DiskOffering"
     firewall: "Firewall"
+    host: "Host"
     job: "Job"
     kubernetes: "Kubernetes"
     loadbalancer: "LoadBalancer"
@@ -109,9 +113,11 @@ class ApacheCloudStack:
         "autoscale": AutoScale,
         "instancegroup": InstanceGroup,
         "backupandrecovery": BackupAndRecovery,
+        "capacity": Capacity,
         "consolesession": ConsoleSession,
         "diskoffering": DiskOffering,
         "firewall": Firewall,
+        "host": Host,
         "job": Job,
         "kubernetes": Kubernetes,
         "loadbalancer": LoadBalancer,
